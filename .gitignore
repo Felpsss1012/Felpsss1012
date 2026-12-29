@@ -1,0 +1,10 @@
+# Cache local dos dados da API (não é necessário versionar)
+.cache/
+
+# Dependências (o projeto não tem dependências de runtime)
+node_modules/
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db

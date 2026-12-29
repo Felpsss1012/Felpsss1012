@@ -1,88 +1,101 @@
+<!-- Gerado automaticamente por scripts/generate.js. Não edite manualmente: altere config.json e rode o script. -->
+<!-- Perfil: https://github.com/Felpsss1012 -->
 
-<div align="center">
-
-# Felipe
-
-### Computer Science Student | Aspiring Technology Professional
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Exploring+the+world+of+technology;Learning+Python+%26+SQL;Interested+in+Cybersecurity+%26+AI;Building+something+new+every+day" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-dark.svg" alt="Felipe Ferrari, @Felpsss1012" width="100%">
+  </picture>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-111827?style=for-the-badge&logo=hackthebox&logoColor=00BFFF" />
-  <img src="https://img.shields.io/badge/Status-Learning-111827?style=for-the-badge&logo=github&logoColor=white" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
+    <img src="assets/about-dark.svg" alt="About Felipe Ferrari" width="100%">
+  </picture>
 </p>
 
-</div>
-
----
-
-## About Me
-
-Hello! I'm Felipe, a Computer Science student from Brazil.
-
-I'm passionate about technology and constantly working to improve my technical skills through studies and practical projects.
-
-- Studying Computer Science.
-- Exploring Cybersecurity and Artificial Intelligence.
-- Learning software development and database management.
-- Interested in automation, infrastructure and technology solutions.
-- Always looking for new challenges and opportunities to learn.
-
-## Tech Stack
-
-### Programming & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,dart,git,github,vscode" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+    <img src="assets/stats-dark.svg" alt="GitHub stats: commits, pull requests, issues, stars and repositories" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+    <img src="assets/languages-dark.svg" alt="Most used languages" width="49%">
+  </picture>
 </p>
 
-### Databases & Data
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
+    <img src="assets/contributions-dark.svg" alt="Contribution graph with current and longest streak" width="100%">
+  </picture>
 </p>
 
-### Currently Exploring
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+    <img src="assets/projects-dark.svg" alt="Projects" width="100%">
+  </picture>
 </p>
 
-## Areas of Interest
+<p align="center">
+  <a href="https://github.com/Felpsss1012/HERD">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg">
+      <img src="assets/project-1-dark.svg" alt="HERD: Jogo em desenvolvimento com Godot e GDScript." width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/Felpsss1012/Reservas_Hidricas_App">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg">
+      <img src="assets/project-2-dark.svg" alt="Reservas_Hidricas_App: App mobile em Flutter para monitoramento hídrico e IoT na Fazenda-Escola UNIFEOB." width="49%">
+    </picture>
+  </a>
+</p>
 
-- Cybersecurity
-- Artificial Intelligence
-- Database Management
-- Software Development
-- Network Infrastructure
-- Automation
+<p align="center">
+  <a href="https://github.com/Felpsss1012/Chatbot-python">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg">
+      <img src="assets/project-3-dark.svg" alt="Chatbot-python: Protótipo de chatbot com IA em Python, MySQL e Raspberry Pi 3 B+." width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/Felpsss1012/WebSite">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg">
+      <img src="assets/project-4-dark.svg" alt="WebSite: Plataforma literária e portfólio digital para o escritor Mario Paulo Martins." width="49%">
+    </picture>
+  </a>
+</p>
 
-## GitHub Statistics
+<p align="center">
+  <a href="https://github.com/Felpsss1012">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-1-light.svg">
+      <img src="assets/link-1-dark.svg" alt="GitHub" width="23%">
+    </picture>
+  </a>
+  <a href="https://web-site-plum-three.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-2-light.svg">
+      <img src="assets/link-2-dark.svg" alt="Website" width="23%">
+    </picture>
+  </a>
+  <a href="https://github.com/Felpsss1012?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-3-light.svg">
+      <img src="assets/link-3-dark.svg" alt="Repositórios" width="23%">
+    </picture>
+  </a>
+</p>
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+    <img src="assets/footer-dark.svg" alt="git push origin main: Everything up-to-date" width="100%">
+  </picture>
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-### "Consistency turns knowledge into expertise."
-
-**Thanks for visiting my profile!**
-
-</div>
+<p align="center"><sub>Inspirado no template <a href="https://www.gitskins.com/templates/commit-grid">Commit Grid</a> · dados via GitHub API</sub></p>

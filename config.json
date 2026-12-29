@@ -1,0 +1,43 @@
+{
+  "username": "Felpsss1012",
+  "displayName": "Felipe Ferrari",
+  "role": "Desenvolvedor e analista de Sistemas",
+  "location": "Casa Branca/SP",
+  "about": {
+    "headline": "Game Dev · Analista de Sistemas · Desenvolvedor de Software",
+    "stack": "Redes | Godot · Python/Java/JS/Dart · MySQL/SQL",
+    "status": "Aberto a novas oportunidades"
+  },
+  "projects": [
+    {
+      "repo": "HERD",
+      "description": "Jogo em desenvolvimento com Godot e GDScript."
+    },
+    {
+      "repo": "Reservas_Hidricas_App",
+      "description": "App mobile em Flutter para monitoramento hídrico e IoT na Fazenda-Escola UNIFEOB."
+    },
+    {
+      "repo": "Chatbot-python",
+      "description": "Protótipo de chatbot com IA em Python, MySQL e Raspberry Pi 3 B+."
+    },
+    {
+      "repo": "WebSite",
+      "description": "Plataforma literária e portfólio digital para o escritor Mario Paulo Martins."
+    }
+  ],
+  "buttons": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Felpsss1012"
+    },
+    {
+      "label": "Website",
+      "url": "https://web-site-plum-three.vercel.app"
+    },
+    {
+      "label": "Repositórios",
+      "url": "https://github.com/Felpsss1012?tab=repositories"
+    }
+  ]
+}
