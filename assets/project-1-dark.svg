@@ -1,17 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="210" viewBox="0 0 630 210" role="img" aria-label="HERD. Jogo em desenvolvimento com Godot e GDScript.">
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="196" viewBox="0 0 588 196" role="img" aria-label="HERD. Jogo em desenvolvimento com Godot e GDScript.">
 <title>HERD. Jogo em desenvolvimento com Godot e GDScript.</title>
 <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-variant-ligatures:none}
-.pop{animation:cgrid-pop 9s ease-in-out infinite}
-.fade{animation:cgrid-fade 9s ease-in-out infinite}
-@keyframes cgrid-pop{0%,100%{opacity:1}45%,55%{opacity:.4}}
-@keyframes cgrid-fade{0%,100%{opacity:1}50%{opacity:.55}}
+.fade{animation:bp-fade 10s ease-in-out infinite}
+.pulse{animation:bp-pulse 8s ease-in-out infinite}
+.blink{animation:bp-blink 2.4s steps(1,end) infinite}
+@keyframes bp-fade{0%,100%{opacity:1}50%{opacity:.68}}
+@keyframes bp-pulse{0%,100%{opacity:1}45%,55%{opacity:.5}}
+@keyframes bp-blink{0%,49%{opacity:1}50%,100%{opacity:.15}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x="0.5" y="0.5" width="629" height="209" rx="14" fill="#0A140D" stroke="#1A2E1F" stroke-width="1"/>
-<g transform="translate(32 31) scale(1.25)" fill="none" stroke="#26A641" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 3h11a2 2 0 0 1 2 2v14a1 1 0 0 1-1 1H7a2 2 0 0 0-2 2V3z"/><path d="M5 18a2 2 0 0 1 2-2h11"/></g>
-<text x="70" y="54" font-size="26" fill="#EEF8F0" font-weight="700">HERD</text>
-<text x="70" y="80" font-size="15" fill="#8FB09A">github.com/Felpsss1012/HERD</text>
-<rect x="564" y="26" width="10" height="10" rx="1.8" fill="#006D32" class="pop" style="animation-delay:0s"/><rect x="577" y="26" width="10" height="10" rx="1.8" fill="#26A641" class="pop" style="animation-delay:0.12s"/><rect x="590" y="26" width="10" height="10" rx="1.8" fill="#39D353" class="pop" style="animation-delay:0.24s"/><rect x="564" y="39" width="10" height="10" rx="1.8" fill="#26A641" class="pop" style="animation-delay:0.12s"/><rect x="577" y="39" width="10" height="10" rx="1.8" fill="#39D353" class="pop" style="animation-delay:0.24s"/><rect x="590" y="39" width="10" height="10" rx="1.8" fill="#26A641" class="pop" style="animation-delay:0.36s"/><rect x="564" y="52" width="10" height="10" rx="1.8" fill="#39D353" class="pop" style="animation-delay:0.24s"/><rect x="577" y="52" width="10" height="10" rx="1.8" fill="#26A641" class="pop" style="animation-delay:0.36s"/><rect x="590" y="52" width="10" height="10" rx="1.8" fill="#006D32" class="pop" style="animation-delay:0.48s"/><text x="30" y="122" font-size="17" fill="#EEF8F0">Jogo em desenvolvimento com Godot e GDScript.</text>
-<rect x="30" y="170" width="13" height="13" rx="2.5" fill="#355570"/><text x="51" y="182" font-size="16" fill="#8FB09A">GDScript</text>
-<text x="544" y="182" font-size="18" fill="#8FB09A" text-anchor="end">★</text>
-<text x="602" y="182" font-size="16" fill="#8FB09A" text-anchor="end">0</text>
+<defs><pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#123253" stroke-width="0.6"/></pattern></defs>
+<rect x="0.5" y="0.5" width="587" height="195" rx="4" fill="#071426" stroke="#1D4874" stroke-width="1.1"/>
+<rect x="1.5" y="1.5" width="585" height="193" rx="3" fill="url(#bpGrid)" opacity="0.5"/>
+<rect x="20" y="22" width="4" height="26" rx="1" fill="#3D9BFF"/><rect x="32" y="22" width="34" height="24" rx="2" fill="#123B63"/><text x="49" y="38.5" font-size="12" fill="#7CC8FF" font-weight="700" text-anchor="middle">01</text>
+<text x="78" y="42" font-size="24" fill="#E8F3FF" font-weight="700">HERD</text>
+<text x="564" y="42" font-size="14" fill="#8FB2D6" text-anchor="end">★ 0</text>
+<text x="78" y="64" font-size="13" fill="#8FB2D6">github.com/Felpsss1012/HERD</text>
+<line x1="24" y1="80" x2="564" y2="80" stroke="#1D4874" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="24" y="110" font-size="16" fill="#E8F3FF">Jogo em desenvolvimento com Godot e GDScript.</text>
+<rect x="24" y="164" width="10" height="10" rx="2" fill="#355570"/><text x="42" y="174" font-size="14" fill="#8FB2D6">GDScript</text>
+<text x="564" y="174" font-size="14" fill="#3D9BFF" text-anchor="end">abrir →</text>
 </svg>

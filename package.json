@@ -2,7 +2,7 @@
   "name": "felpsss1012-profile-readme",
   "version": "1.0.0",
   "private": true,
-  "description": "README de perfil do GitHub gerado com SVGs no estilo Commit Grid.",
+  "description": "README de perfil do GitHub gerado com SVGs em tema blueprint azul.",
   "scripts": {
     "generate": "node scripts/generate.js",
     "validate": "node scripts/validate.js",

@@ -11,7 +11,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
-    <img src="assets/about-dark.svg" alt="About Felipe Ferrari" width="100%">
+    <img src="assets/about-dark.svg" alt="Sobre Felipe Ferrari" width="100%">
   </picture>
 </p>
 
@@ -22,21 +22,21 @@
   </picture>
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
-    <img src="assets/languages-dark.svg" alt="Most used languages" width="49%">
+    <img src="assets/languages-dark.svg" alt="Linguagens mais usadas por bytes" width="49%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
-    <img src="assets/contributions-dark.svg" alt="Contribution graph with current and longest streak" width="100%">
+    <img src="assets/contributions-dark.svg" alt="Calendário de contribuições com sequência atual e maior sequência" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
-    <img src="assets/projects-dark.svg" alt="Projects" width="100%">
+    <img src="assets/projects-dark.svg" alt="Projetos" width="100%">
   </picture>
 </p>
 
@@ -98,4 +98,4 @@
   </picture>
 </p>
 
-<p align="center"><sub>Inspirado no template <a href="https://www.gitskins.com/templates/commit-grid">Commit Grid</a> · dados via GitHub API</sub></p>
+<p align="center"><sub>Perfil gerado e atualizado automaticamente via GitHub Actions</sub></p>
