@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="66 contribuições, sequência atual de 2 dias, maior sequência de 3 dias">
-<title>66 contribuições, sequência atual de 2 dias, maior sequência de 3 dias</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="73 contribuições, sequência atual de 0 dias, maior sequência de 3 dias">
+<title>73 contribuições, sequência atual de 0 dias, maior sequência de 3 dias</title>
 <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-variant-ligatures:none}
 .fade{animation:bp-fade 10s ease-in-out infinite}
 .pulse{animation:bp-pulse 8s ease-in-out infinite}
@@ -14,9 +14,8 @@
 <rect x="32" y="24" width="38" height="24" rx="2" fill="#1266C4"/><text x="51" y="40.5" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" letter-spacing="1">05</text>
 <text x="82" y="46" font-size="21" fill="#0A2138" font-weight="700">Contribuições</text>
 <text x="259.8" y="45" font-size="15" fill="#4E7195">/ últimos 12 meses</text>
-<text x="72" y="92" font-size="12" fill="#4E7195">Dez</text>
-<text x="114" y="92" font-size="12" fill="#4E7195">Jan</text>
-<text x="156" y="92" font-size="12" fill="#4E7195">Fev</text>
+<text x="72" y="92" font-size="12" fill="#4E7195">Jan</text>
+<text x="142" y="92" font-size="12" fill="#4E7195">Fev</text>
 <text x="198" y="92" font-size="12" fill="#4E7195">Mar</text>
 <text x="268" y="92" font-size="12" fill="#4E7195">Abr</text>
 <text x="324" y="92" font-size="12" fill="#4E7195">Mai</text>
@@ -30,7 +29,6 @@
 <text x="62" y="127.4" font-size="12" fill="#4E7195" text-anchor="end">Seg</text>
 <text x="62" y="155.4" font-size="12" fill="#4E7195" text-anchor="end">Qua</text>
 <text x="62" y="183.4" font-size="12" fill="#4E7195" text-anchor="end">Sex</text>
-<rect x="72" y="146" width="11.5" height="11.5" rx="2.2" fill="#D9E8F6"/>
 <rect x="72" y="160" width="11.5" height="11.5" rx="2.2" fill="#AFD1F0" class="pulse" style="animation-delay:0.2s"/>
 <rect x="72" y="174" width="11.5" height="11.5" rx="2.2" fill="#D9E8F6"/>
 <rect x="72" y="188" width="11.5" height="11.5" rx="2.2" fill="#D9E8F6"/>
@@ -394,18 +392,19 @@
 <rect x="800" y="104" width="11.5" height="11.5" rx="2.2" fill="#D9E8F6"/>
 <rect x="800" y="118" width="11.5" height="11.5" rx="2.2" fill="#D9E8F6"/>
 <rect x="800" y="132" width="11.5" height="11.5" rx="2.2" fill="#0E57A8" class="pulse" style="animation-delay:0.1s"/>
-<rect x="800" y="146" width="11.5" height="11.5" rx="2.2" fill="#AFD1F0" class="pulse" style="animation-delay:0.15s"/>
+<rect x="800" y="146" width="11.5" height="11.5" rx="2.2" fill="#0E57A8" class="pulse" style="animation-delay:0.15s"/>
+<rect x="800" y="160" width="11.5" height="11.5" rx="2.2" fill="#D9E8F6"/>
 <text x="703.5" y="236" font-size="12" fill="#4E7195" text-anchor="end">Menos</text>
 <rect x="709.5" y="225.5" width="11" height="11" rx="2" fill="#D9E8F6"/><rect x="723.5" y="225.5" width="11" height="11" rx="2" fill="#AFD1F0"/><rect x="737.5" y="225.5" width="11" height="11" rx="2" fill="#6BAEE8"/><rect x="751.5" y="225.5" width="11" height="11" rx="2" fill="#2C7FD3"/><rect x="765.5" y="225.5" width="11" height="11" rx="2" fill="#0E57A8"/><text x="783.5" y="236" font-size="12" fill="#4E7195">Mais</text>
-<text x="72" y="280" font-size="16" fill="#0A2138">66 contribuições nos últimos 12 meses</text>
+<text x="72" y="280" font-size="16" fill="#0A2138">73 contribuições nos últimos 12 meses</text>
 <rect x="864" y="68" width="304" height="66" rx="4" fill="#E7F1FB" stroke="#B5D1EB" stroke-width="1"/>
 <rect x="864" y="76" width="3" height="50" rx="1" fill="#2C7FD3"/><text x="880" y="86" font-size="11" fill="#4E7195" letter-spacing="0.8">TOTAL DE CONTRIBUIÇÕES</text>
-<text x="880" y="111" font-size="24" fill="#0A2138" font-weight="700">66</text>
-<text x="880" y="127" font-size="12" fill="#4E7195">31 dez 2025 - 30 dez 2026</text>
+<text x="880" y="111" font-size="24" fill="#0A2138" font-weight="700">73</text>
+<text x="880" y="127" font-size="12" fill="#4E7195">1 jan - 31 dez 2026</text>
 <rect x="864" y="142" width="304" height="66" rx="4" fill="#E7F1FB" stroke="#B5D1EB" stroke-width="1"/>
 <rect x="864" y="150" width="3" height="50" rx="1" fill="#2C7FD3"/><text x="880" y="160" font-size="11" fill="#4E7195" letter-spacing="0.8">SEQUÊNCIA ATUAL</text>
-<text x="880" y="185" font-size="24" fill="#0B4F9C" font-weight="700">2 dias</text>
-<text x="880" y="201" font-size="12" fill="#4E7195">29 dez - 30 dez 2026</text>
+<text x="880" y="185" font-size="24" fill="#0B4F9C" font-weight="700">0 dias</text>
+<text x="880" y="201" font-size="12" fill="#4E7195">Nenhuma sequência ativa</text>
 <rect x="864" y="216" width="304" height="66" rx="4" fill="#E7F1FB" stroke="#B5D1EB" stroke-width="1"/>
 <rect x="864" y="224" width="3" height="50" rx="1" fill="#2C7FD3"/><text x="880" y="234" font-size="11" fill="#4E7195" letter-spacing="0.8">MAIOR SEQUÊNCIA</text>
 <text x="880" y="259" font-size="24" fill="#1266C4" font-weight="700">3 dias</text>
